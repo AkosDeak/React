@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Novell Services Login</title>
+    <style>
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Novell Services Login</h1>
+
+    <form action="#" method="post">
+        <!-- Username -->
+        <div class="form-row">
+            <div class="label-col">Username:</div>
+            <div class="input-col">
+                <input type="text" name="username">
+            </div>
+        </div>
+
+        <!-- Password -->
+        <div class="form-row">
+            <div class="label-col">Password:</div>
+            <div class="input-col">
+                <input type="password" name="password">
+            </div>
+        </div>
+
+        <!-- City of Employment -->
+        <div class="form-row">
+            <div class="label-col">City of<br>Employment:</div>
+            <div class="input-col">
+                <input type="text" name="city">
+            </div>
+        </div>
+
+        <!-- Web server -->
+        <div class="form-row">
+            <div class="label-col" style="padding-top: 5px;">Web server:</div>
+            <div class="input-col">
+                <select name="server">
+                    <option value="">-- Choose a server --</option>
+                    <option value="server1">Server 1</option>
+                    <option value="server2">Server 2</option>
+                </select>
+            </div>
+        </div>
+
+        <br>
+
+        <!-- Role (Radio buttons) -->
+        <div class="form-row split-layout">
+            <div class="label-col">Please specify<br>your role:</div>
+            <div class="input-col radio-group">
+                <label><input type="radio" name="role" value="admin"> Admin</label>
+                <label><input type="radio" name="role" value="engineer"> Engineer</label>
+                <label><input type="radio" name="role" value="manager"> Manager</label>
+                <label><input type="radio" name="role" value="guest"> Guest</label>
+            </div>
+        </div>
+
+        <br>
+
+        <!-- Single Sign-on (Checkboxes) -->
+        <div class="form-row split-layout">
+            <div class="label-col">Single Sign-on<br>to the following</div>
+            <div class="input-col checkbox-group">
+                <label><input type="checkbox" name="mail" value="mail"> Mail</label>
+                <label><input type="checkbox" name="payroll" value="payroll"> Payroll</label>
+                <label><input type="checkbox" name="selfservice" value="selfservice"> Self-service</label>
+            </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="button-row">
+            <input type="submit" value="Login">
+            <input type="reset" value="Reset">
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
